@@ -1,0 +1,7 @@
+Day 6 Reflection
+
+Building the To-Do CLI took longer than expected because I had to understand the menu options, task handling, and user input.
+
+Testing the program also took time because I needed to check whether adding, viewing, and deleting tasks worked correctly.
+
+I learned how to build and test a simple command-line application using Python.
