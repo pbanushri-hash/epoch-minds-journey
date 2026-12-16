@@ -1,0 +1,13 @@
+ Day 4  Reading Unfamiliar Code
+Project: Basic Python CLI
+
+1. This project is a simple Python command-line tool.
+2. Its purpose is to calculate the size of a file in megabytes (MB).
+3. The project uses the `os` and `sys` modules.
+4. The `main()` function receives the file path as an argument.
+5. `os.path.getsize()` calculates the file size in bytes.
+6. The program converts bytes into MB by dividing by 1024 squared.
+7. The `print()` function displays the calculated file size.
+8. `sys.argv` reads the arguments provided through the command line.
+9. If no filename is provided, the program displays a help message.
+10. I initially found the command-line arguments and file size conversion confusing, but testing the program helped me understand the flow.
