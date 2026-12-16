@@ -1,0 +1,30 @@
+
+Day 7 - Data Structures
+
+1. List:
+Stores multiple values and allows duplicates.
+
+2. Dictionary:
+Stores data as key-value pairs.
+
+3. Set:
+Stores only unique values.
+
+4. Tuple:
+Stores ordered values that cannot be changed.
+
+Problem 1:
+Used a set to remove duplicate numbers.
+
+Problem 2:
+Used a dictionary to count word frequency.
+
+Problem 3:
+Used a tuple to check whether a subject exists.
+
+Time Complexity:
+Set lookup and dictionary counting are generally fast.
+Tuple membership checking takes linear time.
+
+Learning:
+I learned how to choose suitable data structures for different problems.
